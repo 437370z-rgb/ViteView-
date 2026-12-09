@@ -1,0 +1,18 @@
+{
+  "viteview.msg.enabled": "ViteView включён",
+  "viteview.msg.disabled": "ViteView выключен",
+  "viteview.gui.title": "Настройки ViteView",
+  "viteview.gui.enabled": "Включено",
+  "viteview.gui.distance": "Дальность прорисовки",
+  "viteview.gui.chunks": "чанков",
+  "viteview.gui.quality": "Качество",
+  "viteview.gui.quality.smooth": "Плавно",
+  "viteview.gui.quality.max": "Максимум",
+  "viteview.gui.mode": "Режим",
+  "viteview.gui.mode.lod": "LOD",
+  "viteview.gui.mode.slod": "SLOD",
+  "viteview.gui.camera": "Дебаг-камера",
+  "viteview.gui.stats": "Статистика",
+  "key.viteview.camera": "Дебаг-камера ViteView",
+  "key.categories.viteview": "ViteView"
+}
