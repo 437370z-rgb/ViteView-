@@ -17,7 +17,7 @@ public final class ViteViewClient {
     @SubscribeEvent
     public static void onClientSetup(FMLClientSetupEvent event) {
         ViteView.LOGGER.info("ViteView: клиент инициализирован");
-        MinecraftForge.EVENT_BUS.addListener(LodRenderer::onRenderStage);
-        MinecraftForge.EVENT_BUS.addListener(VvCommand::onRegisterCommands);
+        MinecraftForge.EVENT_BUS.register(LodRenderer.class);
+        MinecraftForge.EVENT_BUS.register(VvCommand.class);
     }
 }
