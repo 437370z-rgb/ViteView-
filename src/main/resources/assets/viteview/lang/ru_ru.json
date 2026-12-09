@@ -12,5 +12,7 @@
   "viteview.gui.mode.lod": "LOD",
   "viteview.gui.mode.slod": "SLOD",
   "viteview.gui.camera": "Дебаг-камера",
-  "viteview.gui.stats": "Статистика"
+  "viteview.gui.stats": "Статистика",
+  "key.viteview.camera": "Дебаг-камера ViteView",
+  "key.categories.viteview": "ViteView"
 }
