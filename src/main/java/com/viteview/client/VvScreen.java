@@ -155,7 +155,7 @@ public class VvScreen extends Screen {
         private final int maxChunks = 1024;
 
         DistanceSlider(int x, int y, int w, int h) {
-            super(x, y, w, h, 0);
+            super(x, y, w, h, Component.empty(), 0.0);
             int vanilla = Minecraft.getInstance().options.renderDistance().get();
             this.minChunks = vanilla + 4;
             int chunks = Mth.clamp(ClientLodCache.distanceChunks, minChunks, maxChunks);
